@@ -13,9 +13,7 @@ The following **required** functionality is completed:
  
 ## Video Walkthrough
 
-Here is a reminder on how to embed Loom videos on GitHub. Feel free to remove this reminder once you upload your README. 
-
-[Guide]](https://www.youtube.com/watch?v=GA92eKlYio4) .
+[Walkthrough][(https://www.loom.com/share/6c8c569036614f58a3d8883e333b74a9?sid=886867af-be0b-41ac-907e-b84dbc92bb7e)]
 
 ## App Brainstorming (Step 4)
 ### Favorite Apps and Features
